@@ -1,0 +1,10 @@
+================ MAX FLOW - MIN CUT RESULT ================
+Max Flow: 32
+Min Cut Value: 32
+S-Set: { 0, 1, 2, 3, 4, 5, 6 }
+
+Min Cut Edges:
+  4 -> 7 (capacity = 12)
+  5 -> 7 (capacity = 9)
+  6 -> 7 (capacity = 11)
+==========================================================
